@@ -5,9 +5,9 @@ ATENÇÃO:  PARA USAR ESTE PASSA A PASSO DEVE-SE ATENTAR AO SEGUINTE:
 3 - SEGUI OS PASSOS COM ATENÇÃO.
 Objetivos
 Use uma ferramenta de quebra de senha para recuperar a senha de um usuário.
-Histórico/Cenário
-Há quatro contas de usuários, Alice, Bob, Eve e Eric, em um sistema Linux. Você recuperará essas senhas
+
 usando John the Ripper, uma ferramenta de quebra de senha de código aberto.
+===========================================================================
 Recursos necessários
 • PC com Ubuntu 16.04 Desktop LTS instalado em um VirtualBox ou em uma máquina virtual VMware.
 Passo 1: Abra uma janela de terminal no Ubuntu.
